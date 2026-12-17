@@ -1,4 +1,7 @@
 {
-  "date": "2026-11-11",
-  "levels": {}
+  "date": "2026-12-17",
+  "levels": {
+    "ITBEES": 4.0,
+    "PSUBNKBEES": 2.0
+  }
 }
